@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+    <h2>Users Table</h2>
+
+    <table>
+        <tr>
+        <th>ID</th>
+        <th>Username</th>
+        <th>Email</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Action</th>
+        </tr>
+
+        <% data.forEach(u => { %>
+            <tr>
+            <td><%= u.id %></td>
+            <td><%= u.username %></td>
+            <td><%= u.email %></td>
+            <td><%= u.firstname %> <%= u.lastname %></td>
+            <td><%= u.age %></td>
+            <td>
+            </td>
+            </tr>
+        <% }) %>
+
+    </table>
+    </div>
+</body>
+</html>

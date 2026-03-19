@@ -1,0 +1,38 @@
+.container {
+  width: 80%;
+  margin: 40px auto;
+}
+
+/* ตาราง */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* หัวตาราง */
+th {
+  background: #2f3640;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+/* ข้อมูล */
+td {
+  padding: 10px;
+  border: 1px solid #000000;
+}
+
+/* hover */
+tr:hover {
+  background: #f1f2f6;
+}
+
+/* แถวสลับสี */
+tr:nth-child(even) {
+  background: #fafafa;
+}
